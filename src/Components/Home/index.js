@@ -23,7 +23,7 @@ class Home extends Component{
                 <h1 className="heading">Build <span className="span-heading">Intelligent</span>, Scalable AI Solutions for the <span className="span-heading">Next</span> Generation</h1>
                 <p className="description">Your Premier AI & Software engineering partner - trasforming ideas into reliable, high-performance products.</p>
                 <div>
-                <button className="btn btn-outline-primary m-3">Explore our services</button> 
+                <button className="btn explore-button-styling m-3">Explore our services</button> 
                 <button className="btn contact-button">Book a Strategy Call</button>
                 </div>
             </div>

@@ -80,3 +80,12 @@
     font-size:20px;
 }
 
+.explore-button-styling {
+  color: #4439db;
+  border: 1px solid #4439db;
+}
+
+.explore-button-styling:hover {
+  background-color: #4439db;
+  color: #fff;
+}
